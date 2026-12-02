@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apex Racing — Crimson Coast Circuit</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; background: #10131a; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap { position: relative; line-height: 0; }
+  canvas {
+    width: min(1280px, 100vw); height: auto; aspect-ratio: 1280 / 800;
+    background: #3f8f3a; border-radius: 6px;
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.6);
+  }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -28px;
+    color: #8b939e; font-size: 13px; text-align: center; line-height: 1.4;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hint">APEX RACING — Crimson Coast Circuit &middot; Arrows / WASD to drive, SPACE to drift, ENTER to start, R to restart</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
